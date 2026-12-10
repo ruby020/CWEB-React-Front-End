@@ -57,6 +57,8 @@ function BookForm({ book, onSaved, onCancelEdit }) {
       title: title,
       author: author,
       price: Number(price),
+      publicationYear: book?.publicationYear ?? 0,
+      stock: book?.stock ?? 0,
     };
 
     let url = "http://localhost:8080/books";
