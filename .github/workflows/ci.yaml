@@ -27,6 +27,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Run tests
+        run: npm test -- --runs
+        
       - name: Build React application
         run: npm run build
 # Test 
