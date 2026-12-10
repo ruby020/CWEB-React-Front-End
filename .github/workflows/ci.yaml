@@ -29,8 +29,11 @@ jobs:
 
       - name: Run tests
         run: npm test -- --runs
-        
+
       - name: Build React application
         run: npm run build
+
+      - name: Build Docker image
+        run: docker build -t book-frontend:latest .
 # Test 
 
